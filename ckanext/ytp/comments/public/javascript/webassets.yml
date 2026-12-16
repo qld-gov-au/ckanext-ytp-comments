@@ -37,4 +37,3 @@ flag-comment-js:
   extra:
     preload:
       - base/main
-      - comments_js/comments-validation-js
