@@ -157,3 +157,10 @@ form#comment_form input[type="submit"] {
     margin-top: 5px;
   }
 }
+
+/* Comment management buttons need to be small. */
+.comment-action .btn {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+}
