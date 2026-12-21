@@ -13,7 +13,7 @@
                 _('Comments') + ' ' + h.get_content_type_comments_badge(pkg.name, 'dataset'),
                 id=pkg.name, content_type=pkg.type) }}
         #}
-        <li>
+        <li {% if request.endpoint == 'comments.list' %}class="active"{% endif %}>
           <a href="{% url_for 'comments.list', id=pkg.name, content_type=pkg.type %}">
             <i class="fa fa-comment"></i> {{_('Comments')}} {{ h.get_content_type_comments_badge(pkg.name, pkg.type) }}
           </a>
